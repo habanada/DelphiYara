@@ -1,0 +1,7 @@
+Win64
+https://www.virustotal.com/gui/file-analysis/NjkxMmZhNDAzYWVmYjU0NTg3YTU0NWNjNTdhZmQ2MjY6MTc5NzYxNzIyNQ==
+c817620f31a75fdd258930478953fa77064f3d160022b71ca5847b36e75bcbbe
+
+Win32
+https://www.virustotal.com/gui/file-analysis/MjU2ZDBjNGUyN2RhNzFiYzNlNDE2Y2JhZmM2NmVlMTE6MTc5NzYxNzMxNw==
+56f32d61da3a766e84b7961002780f523a55423339f4cdc79e731528858fc6e0

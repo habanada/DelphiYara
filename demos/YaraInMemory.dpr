@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Selahattin Erkoc
 (*
    DelphiYara demo: rules from a string, data from memory, an external variable, a rule with an error.   MIT License.
 

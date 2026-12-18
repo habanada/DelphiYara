@@ -1,4 +1,6 @@
 @echo off
+rem SPDX-License-Identifier: MIT
+rem Copyright (c) 2026 Selahattin Erkoc
 rem Builds OpenSSL (libcrypto only is used) as a static library with the static C runtime (/MT), the same runtime as libyara.dll.
 rem   build-openssl.bat <Win64|Win32> <source folder of OpenSSL> <install folder> [Visual Studio folder]
 rem Needs the C++ tools of Visual Studio 2022 and a native Windows Perl in the PATH (Strawberry Perl; the Perl of Git for Windows does not work). No assembler: "no-asm".

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Selahattin Erkoc
 {
    DelphiYara  |  MIT License
    The low level: the functions of libyara.dll, loaded at run time (the program starts without the DLL; YaraLoadLibrary says whether it is there).

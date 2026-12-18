@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Selahattin Erkoc
 (*
    DelphiYara demo: scan a file with a rule file or a folder of rule files.   MIT License.
 

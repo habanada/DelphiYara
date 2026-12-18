@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Selahattin Erkoc
 /*
    DelphiYara  |  native helpers for libyara.dll
    MIT License. The helpers are compiled together with the source of YARA (BSD 3-Clause, VirusTotal) into libyara.dll.

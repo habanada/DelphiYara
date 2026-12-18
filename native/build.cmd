@@ -1,4 +1,6 @@
 @echo off
+rem SPDX-License-Identifier: MIT
+rem Copyright (c) 2026 Selahattin Erkoc
 rem Builds libyara.dll for DelphiYara: checks git, CMake, Visual Studio C++ tools and Perl, then calls build.ps1.
 rem   build.cmd                 with OpenSSL (pe.signatures work), needs Perl
 rem   build.cmd -NoOpenSsl      without OpenSSL, needs no Perl

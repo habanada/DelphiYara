@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Selahattin Erkoc
 (*
    DelphiYara  |  MIT License
    YARA for Delphi: compile rules (from text or files), scan memory or files, read what matched (rule, tags, meta values, strings with offsets).

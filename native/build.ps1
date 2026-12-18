@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Selahattin Erkoc
 # Builds libyara.dll (Win64 and Win32) from the official source of VirusTotal/yara and copies it to ..\bin.
 # With OpenSSL (the default) the signature parts of the pe module work: OpenSSL is fetched as a source tag, built static (libcrypto, /MT) and linked into the DLL.
 #
