@@ -1,0 +1,72 @@
+DelphiYara - licences and what belongs to whom
+==============================================
+
+DelphiYara consists of three parts with three different licences. They are kept
+apart on purpose. This file says which file belongs to which part.
+
+
+1. DelphiYara (MIT License, Copyright (c) 2026 Selahattin Erkoc)
+-----------------------------------------------------------------
+
+   LICENSE                 the MIT licence text
+   src\Yara.Api.pas        loader and declarations (Pascal)
+   src\Yara.pas            the Pascal API (TYaraRules, TYaraCompiler, ...)
+   native\yrd_ext.c        the helper functions yrd_* (C), compiled into libyara.dll
+   native\CMakeLists.txt   build file for libyara.dll
+   native\build.ps1        build script
+   native\build-openssl.bat build script for OpenSSL
+   tests\, demos\          test program, demo programs, demo rules
+
+   yrd_ext.c was written for DelphiYara. It is compiled together with the source of YARA
+   into one DLL, but it is not part of YARA and YARA's authors are not
+   responsible for it.
+
+
+2. YARA (BSD 3-Clause License, Copyright (c) 2007-2016 The YARA Authors)
+------------------------------------------------------------------------
+
+   Project:  https://github.com/VirusTotal/yara
+   Version:  4.6.0 (git tag v4.6.0)
+   Licence text: bin\LICENSE-YARA.txt
+
+   The source of YARA is NOT part of this repository. native\build.ps1 downloads
+   the tag from VirusTotal and builds it without any change: no patch is applied.
+   The built library is bin\Win64\libyara.dll and bin\Win32\libyara.dll.
+
+   The BSD licence requires that its text is delivered with every binary copy.
+   Keep bin\LICENSE-YARA.txt next to libyara.dll.
+
+
+3. OpenSSL (Apache License 2.0, Copyright (c) The OpenSSL Project Authors)
+--------------------------------------------------------------------------
+
+   Project:  https://github.com/openssl/openssl
+   Version:  3.0.22 (git tag openssl-3.0.22)
+   Licence text: bin\LICENSE-OPENSSL.txt
+
+   OpenSSL (libcrypto only) is linked statically into libyara.dll. YARA uses it
+   for the signature parts of its "pe" module and for hashes. Like YARA it is
+   downloaded and built unchanged by the build script.
+
+   Apache 2.0 requires that its text is delivered with every binary copy.
+   Keep bin\LICENSE-OPENSSL.txt next to libyara.dll.
+
+
+What libyara.dll is
+-------------------
+
+   libyara.dll = YARA 4.6.0 (unchanged)
+               + OpenSSL 3.0.22 libcrypto (unchanged, static)
+               + yrd_ext.c (DelphiYara, MIT)
+
+   Because of yrd_ext.c, a libyara.dll from another source (the YARA project,
+   vcpkg, MSYS2, ...) cannot be used with DelphiYara: it has no yrd_* functions.
+   YaraLoadLibrary then returns False and YaraLastError names the missing function.
+
+
+YARA rules
+----------
+
+   Rules are not part of this project, except the three small rules in
+   demos\rules\demo.yar (MIT). Every public rule set has its own licence; check it
+   before you use or pass on a set.

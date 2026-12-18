@@ -1,0 +1,2 @@
+Hello World from DelphiYara.
+This text only exists so that demos\rules\demo.yar has something to find.

@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{F2B7C4A1-5D93-4E6A-A810-7C3E9B5D2F04}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="tests\YaraTest.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="demos\YaraScan.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="demos\YaraInMemory.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="YaraTest">
+        <MSBuild Projects="tests\YaraTest.dproj" Targets="Build"/>
+    </Target>
+    <Target Name="YaraTest:Clean">
+        <MSBuild Projects="tests\YaraTest.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="YaraTest:Make">
+        <MSBuild Projects="tests\YaraTest.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="YaraScan">
+        <MSBuild Projects="demos\YaraScan.dproj" Targets="Build"/>
+    </Target>
+    <Target Name="YaraScan:Clean">
+        <MSBuild Projects="demos\YaraScan.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="YaraScan:Make">
+        <MSBuild Projects="demos\YaraScan.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="YaraInMemory">
+        <MSBuild Projects="demos\YaraInMemory.dproj" Targets="Build"/>
+    </Target>
+    <Target Name="YaraInMemory:Clean">
+        <MSBuild Projects="demos\YaraInMemory.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="YaraInMemory:Make">
+        <MSBuild Projects="demos\YaraInMemory.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="YaraTest;YaraScan;YaraInMemory"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="YaraTest:Clean;YaraScan:Clean;YaraInMemory:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="YaraTest:Make;YaraScan:Make;YaraInMemory:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>
